@@ -20,6 +20,14 @@
   ],
   "releases": [
     {
+      "version": "1.0.0",
+      "date": "2026-12-06",
+      "requires": ">=2.8.0",
+      "url": "https://github.com/Shade1982/gameyfin-gogdb-metadata-plugin/releases/download/v1.0.0/gogdb-plugin-1.0.0.jar",
+      "sha512sum": "8ebadfed20c153725d0d62526cb20daa5e8267bb2f1bcdbabf854519af48b0f247c14a3348e1b3f9e504ab06ce35fae6180ceade979e9590eaa33ff3e6296942",
+      "changelog": "First stable release. Minimum required Gameyfin version raised to 2.8.0."
+    },
+    {
       "version": "0.1.3",
       "date": "2026-10-22",
       "requires": ">=2.5.1",
