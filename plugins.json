@@ -129,6 +129,14 @@
       ],
       "releases": [
         {
+          "version": "1.0.0",
+          "date": "2026-12-06",
+          "requires": ">=2.8.0",
+          "url": "https://github.com/Shade1982/gameyfin-pcgw-metadata-plugin/releases/download/v1.0.0/pcgamingwiki-plugin-1.0.0.jar",
+          "sha512sum": "8431fd8bb1d10efb3aeea633ce685638291037143aca58cfceceb2cf37d7c844e1e7f60ec132afdbf5aadb8242ee7565df61e1c3a8369eb1fec5d8308e0ebc72",
+          "changelog": "First stable release. Minimum required Gameyfin version raised to 2.8.0."
+        },
+        {
           "version": "0.1.10",
           "date": "2026-10-20",
           "requires": ">=2.5.0",
